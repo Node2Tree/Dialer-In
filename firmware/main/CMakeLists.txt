@@ -1,0 +1,1 @@
+idf_component_register(SRCS "main.c" "boot_logo.c" "board.c" "ui.c" "font_cn.c" "font_mono_18.c" "font_mono_34.c" INCLUDE_DIRS "." REQUIRES esp_lcd esp_driver_gpio esp_driver_spi esp_driver_uart driver esp_timer nvs_flash json lvgl esp_lcd_st7796)

@@ -1,0 +1,5 @@
+{
+    "files.encoding": "utf8",
+    "idf.port": "COM3",
+    "idf.adapterTargetName": "esp32"
+}

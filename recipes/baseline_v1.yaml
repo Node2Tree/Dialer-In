@@ -1,0 +1,27 @@
+name: Baseline
+dose_g: 10
+grind: 55
+ratio: 15
+
+pours:
+  - ml: 30
+    temp_c: 91
+    pattern: spiral
+    agitation: true
+    pause_s: 30
+    rpm: 100
+    flow_ml_s: 3.0
+
+  - ml: 60
+    temp_c: 91
+    pattern: spiral
+    pause_s: 10
+    rpm: 100
+    flow_ml_s: 3.0
+
+  - ml: 60
+    temp_c: 91
+    pattern: spiral
+    pause_s: 0
+    rpm: 100
+    flow_ml_s: 3.0
